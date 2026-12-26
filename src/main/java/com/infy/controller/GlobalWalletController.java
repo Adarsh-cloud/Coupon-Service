@@ -20,7 +20,7 @@ public class GlobalWalletController {
 
     @PostMapping("/transfer/{amount}")
     public ResponseEntity<AccountResponseDTO> transferFunds(@RequestBody AccountRequestDTO accountRequestDTO, @PathVariable Double amount){
-        AccountResponseDTO accountResponseDTO = new AccountResponseDTO();
+        AccountResponseDTO accountResponseDTO;
         accountResponseDTO = accountService.walletTransfer(accountRequestDTO, amount);
         return  new ResponseEntity<>(accountResponseDTO,HttpStatus.OK);
     }

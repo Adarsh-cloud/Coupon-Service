@@ -1,6 +1,5 @@
 package com.infy.handler;
 
-import com.infy.DTO.walletDTO.AccountResponseDTO;
 import com.infy.exception.walletException.AccountNotFoundException;
 import com.infy.exception.walletException.InsufficientBalanceException;
 import com.infy.exception.walletException.InvalidATransferAmountException;
